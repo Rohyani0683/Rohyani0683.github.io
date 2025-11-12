@@ -1,0 +1,109 @@
+/* ----------------------------------------------------------------
+   BAGIAN 1: RESET DAN STYLING DASAR (SAMA SEPERTI SEBELUMNYA)
+---------------------------------------------------------------- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; 
+    color: #333; 
+}
+
+/* HEADER DAN NAVIGASI */
+header {
+    background-color: #0077b6; 
+    color: white; 
+    padding: 20px 0; /* Padding atas/bawah 20px */
+    text-align: center;
+}
+header h1 {
+    margin-bottom: 5px;
+}
+
+/* GAYA NAVIGASI (Link di dalam tag NAV) */
+nav a {
+    color: #90e0ef; /* Warna link di navbar */
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 10px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s; /* Efek transisi halus */
+}
+
+/* Efek saat mouse hover di atas link */
+nav a:hover {
+    background-color: #023e8a; /* Warna latar saat di-hover */
+}
+
+/* SECTION UTAMA */
+section {
+    padding: 20px 40px; 
+    margin: 20px auto; 
+    max-width: 800px; 
+    background-color: white;
+    border-radius: 8px; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+}
+
+/* GAMBAR: Membuat gambar responsif */
+section img {
+    width: 100%; 
+    height: auto;
+    border-radius: 5px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+footer a {
+    color: #90e0ef; 
+    text-decoration: none; 
+}
+
+/* ----------------------------------------------------------------
+   BAGIAN 2: SELECTOR SPESIFIK (CLASS DAN ID)
+---------------------------------------------------------------- */
+
+/* Class untuk Peringatan */
+.peringatan {
+    color: #d90429; /* Merah menyala */
+    font-style: italic;
+    font-weight: bold;
+    border: 1px solid #d90429;
+    padding: 10px;
+    background-color: #ffe0e0;
+    text-align: center;
+    border-radius: 5px;
+}
+
+/* Class untuk Tombol (Digunakan pada link) */
+.tombol-primer {
+    display: inline-block; /* Agar bisa diatur padding/margin */
+    background-color: #ff6f61; 
+    color: white !important; /* Penting untuk menimpa warna link */
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.tombol-primer:hover {
+    background-color: #e55c50; /* Efek hover saat disentuh */
+}
+
+/* Class untuk Item List Destinasi */
+.list-item-unik {
+    background-color: #e0f7fa; 
+    margin-bottom: 10px;
+    padding: 15px;
+    border-left: 5px solid #0077b6;
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
